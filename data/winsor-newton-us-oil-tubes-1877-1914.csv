@@ -1,0 +1,83 @@
+year,date_label,year_basis,seller,city,brand,pigment_as_listed,colour_family,price_cents,tube_size,price_basis,ratio_to_vermilion,ia_identifier,note
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Prussian Blue,blue,10,,per tube retail (cents),0.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Crimson Lake,red,10,,per tube retail (cents),0.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Permanent Blue,blue,10,,per tube retail (cents),0.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Vermilion,red,18,,per tube retail (cents),1.0,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Cerulean Blue,blue,18,,per tube retail (cents),1.0,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Cobalt Blue,blue,28,,per tube retail (cents),1.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,French Ultramarine,blue,28,,per tube retail (cents),1.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Madder Lake,red,28,,per tube retail (cents),1.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Rose Madder,red,28,,per tube retail (cents),1.556,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Carmine,red,40,,per tube retail (cents),2.222,pricedillustrate00fros,
+1877,1877,표제면 1877,Frost & Adams,Boston,Winsor & Newton,Madder Carmine,red,40,,per tube retail (cents),2.222,pricedillustrate00fros,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Prussian Blue,blue,10,,per tube (cents),0.556,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Crimson Lake,red,10,,per tube (cents),0.556,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Permanent Blue,blue,10,,per tube (cents),0.556,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Vermilion,red,18,,per tube (cents),1.0,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Cerulean Blue,blue,18,,per tube (cents),1.0,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Cobalt Blue,blue,30,,per tube (cents),1.667,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,French Ultramarine,blue,30,,per tube (cents),1.667,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Madder Lake,red,30,,per tube (cents),1.667,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Rose Madder,red,30,,per tube (cents),1.667,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Carmine,red,40,,per tube (cents),2.222,pricelistofartis00jane,
+1879,1879,표제면 1879,Janentzky & Co.,Philadelphia,Winsor & Newton,Madder Carmine,red,40,,per tube (cents),2.222,pricelistofartis00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Prussian Blue,blue,8,,"per tube, artists' net (cents)",0.444,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Crimson Lake,red,8,2인치(** 표시),"per tube, artists' net (cents)",0.444,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Permanent Blue,blue,8,2인치(** 표시),"per tube, artists' net (cents)",0.444,illustratedprice00jane,CSV 에 빠져 있던 행(면 대조로 추가)
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Vermilion,red,18,,"per tube, artists' net (cents)",1.0,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Cerulean Blue,blue,18,,"per tube, artists' net (cents)",1.0,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Cobalt Blue,blue,25,,"per tube, artists' net (cents)",1.389,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,French Ultramarine,blue,25,,"per tube, artists' net (cents)",1.389,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Madder Lake,red,25,,"per tube, artists' net (cents)",1.389,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Rose Madder,red,25,,"per tube, artists' net (cents)",1.389,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Carmine,red,40,,"per tube, artists' net (cents)",2.222,illustratedprice00jane,
+1884,1884,"머리말 날짜 February, 1884(면 그림으로 확인 — OCR 이 1881 로 오독)",Janentzky & Weber,Philadelphia,Winsor & Newton,Madder Carmine,red,40,,"per tube, artists' net (cents)",2.222,illustratedprice00jane,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Prussian Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Crimson Lake,red,12.5,,per dozen ÷ 12 (cents),0.625,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Permanent Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Vermilion,red,20,,per dozen ÷ 12 (cents),1.0,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Alizarin Crimson,red,20,,per dozen ÷ 12 (cents),1.0,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Cerulean Blue,blue,20,,per dozen ÷ 12 (cents),1.0,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Cobalt Blue,blue,35,,per dozen ÷ 12 (cents),1.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,French Ultramarine,blue,35,,per dozen ÷ 12 (cents),1.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Madder Lake,red,35,,per dozen ÷ 12 (cents),1.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Rose Madder,red,35,,per dozen ÷ 12 (cents),1.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Carmine,red,55,,per dozen ÷ 12 (cents),2.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1896,1896 이후,"IA 목록 [1892]. 본문 227쪽에 「Patented December 31, 1895.」 → 1896년 이후 인쇄",F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Madder Carmine,red,55,,per dozen ÷ 12 (cents),2.75,PricedCatalogueOfArtistsMaterials...AndDrawingMaterialsF.w.Devoe,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Prussian Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Crimson Lake,red,12.5,,per dozen ÷ 12 (cents),0.625,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Permanent Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Vermilion,red,20,,per dozen ÷ 12 (cents),1.0,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Alizarin Crimson,red,20,,per dozen ÷ 12 (cents),1.0,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Cerulean Blue,blue,20,,per dozen ÷ 12 (cents),1.0,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Cobalt Blue,blue,35,,per dozen ÷ 12 (cents),1.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,French Ultramarine,blue,35,,per dozen ÷ 12 (cents),1.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Madder Lake,red,35,,per dozen ÷ 12 (cents),1.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Rose Madder,red,35,,per dozen ÷ 12 (cents),1.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Carmine,red,55,,per dozen ÷ 12 (cents),2.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,Madder Carmine,red,55,,per dozen ÷ 12 (cents),2.75,illustratedpricel00wins,
+1895,1895 무렵,IA 목록 1895 ca.(인쇄 연도 없음),Winsor & Newton (New York),New York,Winsor & Newton,"Genuine Ultramarine, full strength (per tube)",blue,720,,per tube (cents),36.0,illustratedpricel00wins,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Prussian Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Crimson Lake,red,12.5,,per dozen ÷ 12 (cents),0.625,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Permanent Blue,blue,12.5,,per dozen ÷ 12 (cents),0.625,pricedcatalogueo00fwde,CSV 에 빠져 있던 행(면 대조로 추가)
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Vermilion,red,20,,per dozen ÷ 12 (cents),1.0,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Alizarin Crimson,red,20,,per dozen ÷ 12 (cents),1.0,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Cerulean Blue,blue,20,,per dozen ÷ 12 (cents),1.0,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Cobalt Blue,blue,35,,per dozen ÷ 12 (cents),1.75,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,French Ultramarine,blue,35,,per dozen ÷ 12 (cents),1.75,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Madder Lake,red,35,,per dozen ÷ 12 (cents),1.75,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Rose Madder,red,35,,per dozen ÷ 12 (cents),1.75,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Carmine,red,55,,per dozen ÷ 12 (cents),2.75,pricedcatalogueo00fwde,
+1902,1902 이후,IA 목록 1900. 본문 117쪽 1901년·222쪽 1902년 특허 표기(글자층으로 확인) → 1902년 이후 인쇄. 끼워진 1905 가격표는 연필 가격표,F. W. Devoe & C. T. Raynolds,New York,Winsor & Newton,Madder Carmine,red,55,,per dozen ÷ 12 (cents),2.75,pricedcatalogueo00fwde,
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Prussian Blue,blue,12.5,4인치,per dozen ÷ 12 (cents),0.625,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .08 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Crimson Lake,red,12.5,2인치,per dozen ÷ 12 (cents),0.625,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .08 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Permanent Blue,blue,12.5,2인치,per dozen ÷ 12 (cents),0.625,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .08 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Vermilion,red,20,2인치,per dozen ÷ 12 (cents),1.0,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .18 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Alizarin Crimson,red,20,2인치,per dozen ÷ 12 (cents),1.0,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .18 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Cerulean Blue,blue,20,2인치,per dozen ÷ 12 (cents),1.0,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .18 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Cobalt Blue,blue,35,2인치,per dozen ÷ 12 (cents),1.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .28 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,French Ultramarine,blue,35,2인치,per dozen ÷ 12 (cents),1.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .28 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Madder Lake,red,35,2인치,per dozen ÷ 12 (cents),1.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .28 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Rose Madder,red,35,2인치,per dozen ÷ 12 (cents),1.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .28 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Carmine,red,55,2인치,per dozen ÷ 12 (cents),2.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .40 도 인쇄됨
+1914,1914,표제 Descriptive catalogue 1914,Frost & Adams Co.,Boston,Winsor & Newton,Madder Carmine,red,55,2인치,per dozen ÷ 12 (cents),2.75,DescriptiveCatalogue1914FrostAdamsCo.ImportersAndDealersIn,같은 면에 낱개 값 Each .40 도 인쇄됨
