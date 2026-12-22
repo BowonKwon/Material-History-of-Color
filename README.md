@@ -1,8 +1,8 @@
 # 색의 물질사 — 파랑과 빨강 · The Material History of Color: blue and red
 
-파랑과 빨강을 만든 재료 스물네 가지와, 그 재료가 분석으로 확인된 작품 마흔세 점을 원자료로 읽는 사이트입니다. 재료가 어디서 왔고 어떻게 만들었으며, 값이 얼마였고 시간이 지나며 어떻게 변했는지를 보존과학 논문과 옛 화구상 가격표로 따라갑니다. 비상업 교육용이며 판 0.1입니다.
+파랑과 빨강을 만든 재료 스물네 가지와, 그 재료가 분석으로 확인된 작품 마흔세 점을 원자료로 읽는 사이트입니다. 재료가 어디서 왔고 어떻게 만들었으며, 값이 얼마였고 시간이 지나며 어떻게 변했는지를 보존과학 논문과 옛 화구상 가격표로 따라갑니다. 비상업 교육용이며 판 0.1.1입니다.
 
-A site that reads, from the original sources, twenty-four materials that made blue and red and forty-three works in which they have been identified by analysis. It follows where each material came from, how it was made, what it cost and how it has changed over time, through conservation-science papers and old colormen's price lists. It is noncommercial and educational; this is version 0.1.
+A site that reads, from the original sources, twenty-four materials that made blue and red and forty-three works in which they have been identified by analysis. It follows where each material came from, how it was made, what it cost and how it has changed over time, through conservation-science papers and old colormen's price lists. It is noncommercial and educational; this is version 0.1.1.
 
 - 사이트 · Site: https://bowonkwon.github.io/Material-History-of-Color/
 
